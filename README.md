@@ -18,4 +18,4 @@ A clean and lightweight Android "Sign Up" interface built using XML and Material
 3. Sync Gradle and click **Run**.
 
 ---
-*Developed as the first task - Android app Development Courses - By Salman Abualhin.*
+*Developed as the first task - Android app Development Course - By Salman Abualhin.*
